@@ -197,46 +197,48 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
                 Aug-Oct 2026
               </p>
               <p className="[word-break:break-word] font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[20px] text-black w-[158px]" data-node-id="1:195">
-                Live
+                Pilot + design proposal
               </p>
             </div>
           </div>
           <div className="content-stretch flex flex-col gap-[26px] items-start relative shrink-0 w-full" data-node-id="1:196">
             <h2 className="[word-break:break-word] font-['Oswald'] font-semibold leading-[1.176] relative shrink-0 text-[36px] text-black w-full" data-node-id="1:197">
-              Impact
+              Pilot outcomes
             </h2>
+            <p className="pilot-evidence-note">An earlier pilot changed offer count and eligibility. These reported before/after results informed the design proposal shown here; they do not measure the impact of the proposed screens. “pp” means percentage points.</p>
             <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="1:198">
               <div className="content-stretch flex flex-col gap-[32px] items-start justify-center relative shrink-0 w-[280px]" data-node-id="1:199">
                 <div className="bg-[rgba(133,219,98,0.3)] content-stretch flex flex-col h-[135px] items-start pb-[21px] pl-[21px] pr-[14px] pt-[14px] relative rounded-[12px] shrink-0 w-full" data-node-id="1:200">
                   <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start relative shrink-0 text-black w-[234px]" data-node-id="1:201">
                     <p className="font-['Oswald'] font-semibold leading-[1.176] relative shrink-0 text-[37.333px] w-full" data-node-id="1:202">
-                      8%
+                      +3.3 pp
                     </p>
-                    <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[16px] w-full" data-node-id="1:203">{`new riders reaching 50 deliveries in their first week `}</p>
+                    <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[16px] w-full" data-node-id="1:203">50 deliveries within 7 days: 40.2% → 43.5%</p>
                   </div>
                 </div>
                 <div className="bg-[rgba(133,219,98,0.3)] content-stretch flex flex-col h-[135px] items-start pb-[21px] pl-[19px] pr-[14px] pt-[14px] relative rounded-[12px] shrink-0 w-full" data-node-id="1:204">
                   <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start relative shrink-0 text-black w-[235px]" data-node-id="1:205">
                     <p className="font-['Oswald'] font-semibold leading-[1.176] relative shrink-0 text-[37.333px] w-full" data-node-id="1:206">
-                      8.1%
+                      +2.3 pp
                     </p>
                     <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[16px] w-full" data-node-id="1:207">
-                      still active at 200 deliveries, 30 days later
+                      200 deliveries within 30 days: 25% → 27.3%
                     </p>
                   </div>
                 </div>
                 <div className="bg-[rgba(133,219,98,0.3)] content-stretch flex flex-col h-[135px] items-start pb-[17px] pt-[14px] px-[17px] relative rounded-[12px] shrink-0 w-full" data-node-id="1:208">
                   <div className="[word-break:break-word] content-stretch flex flex-col gap-[20px] items-start relative shrink-0 text-black w-[234px]" data-node-id="1:209">
                     <p className="font-['Oswald'] font-semibold leading-[1.176] relative shrink-0 text-[37.333px] w-full" data-node-id="1:210">
-                      ₹0
+                      Same budget
                     </p>
                     <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[16px] w-full" data-node-id="1:211">
-                      extra incentive spend: same budget as the old offer
+                      Design constraint: no planned increase in incentive spend
                     </p>
                   </div>
                 </div>
               </div>
-              <div className="bg-[var(--blinkit\/blinkit-white,white)] border-[1.17px] border-[var(--color\/borders\/white,white)] border-solid h-[469px] overflow-clip relative rounded-[37.441px] shrink-0 w-[753px]" data-node-id="1:212">
+              <div className="bg-[var(--blinkit\/blinkit-white,white)] border-[1.17px] border-[var(--color\/borders\/white,white)] border-solid h-[469px] overflow-clip relative rounded-[37.441px] shrink-0 w-[753px]" data-node-id="1:212" aria-label="Preview of the proposed UI, not the pilot">
+                <span className="proposal-preview-label">Proposed UI · not the pilot</span>
                 <div className="absolute border-0 border-[#fff9e5] border-solid bottom-[-83.36px] h-[614.265px] opacity-80 right-[-550.41px] w-[1370.104px]" data-node-id="1:213" style={{ backgroundImage: "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1370.1 614.27' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-56.136 -38.646 379.28 -23.231 1727.9 370.43)'><stop stop-color='rgba(247,211,95,1)' offset='0.13801'/><stop stop-color='rgba(249,222,135,0.75)' offset='0.26461'/><stop stop-color='rgba(251,233,175,0.5)' offset='0.3912'/><stop stop-color='rgba(255,255,255,0)' offset='0.64439'/></radialGradient></defs></svg>\"), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 1370.1 614.27' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(116.46 -54.08 530.76 48.194 0.00017173 371.22)'><stop stop-color='rgba(95,212,122,1)' offset='0'/><stop stop-color='rgba(135,223,155,0.75)' offset='0.21291'/><stop stop-color='rgba(175,234,189,0.5)' offset='0.42583'/><stop stop-color='rgba(255,255,255,0)' offset='0.85165'/></radialGradient></defs></svg>\"), linear-gradient(180deg, rgba(255, 255, 255, 0.09) 0%, rgb(255, 255, 255) 100%), linear-gradient(90deg, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%)" }} data-name="Component 12" />
                 <Media className="-translate-x-1/2 -translate-y-1/2 absolute h-[432px] left-1/2 rounded-[21px] top-[calc(50%+0.5px)] w-[203px]" data-node-id="1:214" data-name="Screen Recording 2026-11-01 at 5.27.19 pm 1" name="impact" poster="/first-fifty/assets/poster-0.png" />
               </div>
@@ -311,7 +313,7 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
                       Rider does the first order delivery (FOD) to get the incentive
                     </p>
                     <p className="relative shrink-0 w-[269px]" data-node-id="1:241">
-                      ~80% drop off before 50 orders
+                      Before the pilot, 40.2% reached 50 deliveries within 7 days
                     </p>
                   </div>
                 </div>
@@ -323,7 +325,7 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
                   OUR GOAL
                 </p>
                 <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[24px] w-full" data-node-id="1:245">
-                  How might we make new rider reach a 100 delivery goal mark?
+                  How might we help new riders reach their first 50 deliveries?
                 </p>
               </div>
             </div>
@@ -405,7 +407,7 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
             </li>
           </ol>
         </div>
-        <div className="research-stats"><article className="achievement-card"><h3>Offers achieved in week 1</h3><div className="comparison-row"><div className="comparison-label"><span>New riders</span><strong>~48%</strong></div><div className="comparison-track" role="img" aria-label="New riders: approximately 48 percent"><span style={{width:'48%'}} /></div></div><div className="comparison-row existing"><div className="comparison-label"><span>Existing riders</span><strong>~68%</strong></div><div className="comparison-track" role="img" aria-label="Existing riders: approximately 68 percent"><span style={{width:'68%'}} /></div></div></article><article className="expectation-card"><img src={imgImage54540} width="120" height="119" alt="" /><div><p className="expectation-value">~58%</p><p className="expectation-caption">of churned riders cited a gap between expected and actual earnings</p></div></article></div>
+        <div className="research-stats"><article className="achievement-card"><h3>Offers achieved in week 1</h3><div className="comparison-row"><div className="comparison-label"><span>New riders</span><strong>~48%</strong></div><div className="comparison-track" role="img" aria-label="New riders: approximately 48 percent"><span style={{width:'48%'}} /></div></div><div className="comparison-row existing"><div className="comparison-label"><span>Existing riders</span><strong>~68%</strong></div><div className="comparison-track" role="img" aria-label="Existing riders: approximately 68 percent"><span style={{width:'68%'}} /></div></div></article><article className="expectation-card"><img src={imgImage54540} width="120" height="119" alt="" /><div><p className="expectation-value">~58%</p><p className="expectation-caption">of interviewed riders who had stopped delivering cited an earnings-expectation gap</p></div></article></div>
       </div></section><section className="scene pilot"><div className="[word-break:break-word] absolute content-stretch flex flex-col gap-[26px] items-start left-[27px] text-black top-[0px] w-[1177px]" data-node-id="1:302">
         <div className="content-stretch flex flex-col gap-[9px] items-start relative shrink-0 w-full" data-node-id="1:303">
           <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[20px] w-full" data-node-id="1:304">
@@ -419,7 +421,7 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
           For the seven days after a rider’s first delivery, the pilot ran just two offers and removed the extra conditions riders normally had to meet to unlock them.
         </p>
       </div><div className="result-grid"><article className="result-card"><div className="result-top"><p className="result-period">Within 7 days</p><span className="result-lift">+3.3 percentage points</span></div><div className="result-values"><div><span className="result-label">Before pilot</span><p className="result-before">40.2%</p></div><span className="result-arrow" aria-hidden="true">→</span><div><span className="result-label">After pilot</span><p className="result-after">43.5%</p></div></div><p className="result-caption">Completed 50 orders</p></article><article className="result-card"><div className="result-top"><p className="result-period">Within 30 days</p><span className="result-lift">+2.3 percentage points</span></div><div className="result-values"><div><span className="result-label">Before pilot</span><p className="result-before">25%</p></div><span className="result-arrow" aria-hidden="true">→</span><div><span className="result-label">After pilot</span><p className="result-after">27.3%</p></div></div><p className="result-caption">Completed 200 orders</p></article></div><p className="[word-break:break-word] absolute font-['Outfit'] font-light leading-[normal] left-[27px] text-[26px] text-black top-[505px] w-[1177px]" data-node-id="1:322">
-        Pilot results compare cohorts before and after the offer changes. The pilot changed offer count and eligibility together, so the comparison can’t isolate either change. The screens below belong to a subsequent proposal.
+        Reported before/after pilot figures: +3.3 and +2.3 percentage points respectively. Both offer count and eligibility changed together, so the comparison cannot isolate either change or establish the effect of the later UI proposal. Cohort sizes and measurement dates are not included in this case study.
       </p></section><section className="scene proposal"><div className="[word-break:break-word] absolute content-stretch flex flex-col gap-[26px] items-start left-[31px] text-black top-[0px] w-[1177px]" data-node-id="1:307">
         <div className="content-stretch flex flex-col gap-[9px] items-start relative shrink-0 w-full" data-node-id="1:308">
           <p className="font-['Outfit'] font-normal leading-[normal] relative shrink-0 text-[20px] w-full" data-node-id="1:309">
@@ -438,7 +440,7 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
         </p>
       </div>
 <p className="[word-break:break-word] absolute font-['Outfit'] font-light leading-[normal] left-[31px] text-[26px] text-black top-[117px] w-[659px]" data-node-id="1:319">
-        After the rider does the FOD, we give them video talking about short term offers he needs to complete and how much incentive will be shown
+        After the first delivery, a short video introduces the initial offers, their milestones, and how incentive earnings will appear.
       </p>
 <div className="absolute bg-[rgba(255,229,158,0.28)] border-[2.113px] border-[var(--color\/borders\/white,white)] border-solid h-[846.806px] left-[716px] rounded-[67.602px] top-[57px] w-[455px]" data-node-id="1:330" />
 <Media className="absolute h-[778.507px] left-[761.14px] rounded-[36.111px] top-[96.72000000000025px] w-[363.614px]" data-node-id="1:335" data-name="Screen Recording 2026-11-09 at 9.19.26 pm 1" name="first-order" poster="/first-fifty/assets/poster-3.png" />
@@ -638,12 +640,12 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
           </div>
         </div>
       </div>
-<p className="[word-break:break-word] absolute font-['Partners'] leading-[20.955px] left-[600px] not-italic text-[13.89px] text-black top-[785px] w-[141px] whitespace-pre-wrap" data-node-id="1:395">{`giving them  a glimpse of total earning`}</p>
+<p className="[word-break:break-word] absolute font-['Partners'] leading-[20.955px] left-[600px] not-italic text-[13.89px] text-black top-[785px] w-[141px] whitespace-pre-wrap" data-node-id="1:395">{`Show total earnings at a glance`}</p>
 <p className="[word-break:break-word] absolute font-['Partners'] leading-[20.955px] left-[420px] not-italic text-[13.89px] text-black top-[736px] w-[141px]" data-node-id="1:396">
-        making incentive pay upfront and transparent
+        Make earned incentive pay visible
       </p>
 <p className="[word-break:break-word] absolute font-['Partners'] leading-[20.955px] left-[31px] not-italic text-[13.89px] text-black top-[743px] w-[141px]" data-node-id="1:397">
-        Telling them how much they earn from the base order
+        Separate order pay from incentive pay
       </p></section><section className="scene second-order"><div className="absolute bg-[#daf4d0] content-stretch flex items-center justify-center left-[40px] py-[12px] rounded-[8px] top-[0px] w-[274px]" data-node-id="1:260">
         <p className="[word-break:break-word] font-['Outfit'] font-medium leading-[normal] relative shrink-0 text-[26px] text-black text-center w-[269px]" data-node-id="1:261">
           2- 20 order journey
@@ -682,6 +684,6 @@ export default function CaseStudy(){return (<main className="case-study" id="cas
           </h2>
         </div>
         <p className="font-['Outfit'] font-light leading-[normal] relative shrink-0 text-[26px] w-full" data-node-id="1:316">
-          Start by tracking how many new riders reach 50 orders after their first delivery, then extend the measure to 100 orders as later stages roll out. Track first-week offer achievement alongside retention, with incentive spend as the guardrail.
+          Evaluate the proposed screens by measuring the share of new riders completing 50 deliveries within 7 days of their first delivery. Use 200 deliveries within 30 days as a longer-term completion measure, alongside offer comprehension and achievement, with incentive spend as the guardrail. These are proposed evaluation measures, not results from the screens shown here.
         </p>
       </div></section></main>)}

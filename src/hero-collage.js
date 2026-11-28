@@ -10,7 +10,7 @@ export function setupHeroCollage() {
     section.innerHTML = `<div class="hc-scene">
       <div class="hc-texture" aria-hidden="true"></div>
       <div class="hc-girl"><video poster="/hero-collage/girl-poster.webp" autoplay muted loop playsinline preload="auto" aria-label="Illustrated Sanyukta drawing at her laptop with her cat"><source src="/hero-collage/girl.webm" type="video/webm"></video></div>
-      <div class="hc-note"><div class="hc-intro"><h1 class="hc-crayon-title" aria-label="I am Sanyukta"><img class="hc-crayon-name" src="/hero-lettering/name.webp" width="1825" height="862" alt="I am Sanyukta" fetchpriority="high" decoding="async">${doodles}</h1><p>I have experience designing mobility and transport experiences. I’m currently working on my thesis on the visual anatomy of Indian scripts and their evolution at IIT Jodhpur.</p></div></div>
+      <div class="hc-note"><div class="hc-intro"><h1 class="hc-crayon-title" aria-label="I am Sanyukta"><img class="hc-crayon-name" src="/hero-lettering/name.webp" width="1825" height="862" alt="I am Sanyukta" fetchpriority="high" decoding="async">${doodles}</h1><p>I have experience designing mobility and transport experiences. I’m currently working on my thesis on the visual anatomy of Indian scripts and their evolution at IIT Jodhpur.</p><p class="hc-availability">Full-time at Blinkit · Available for new roles from June 2027.</p></div></div>
       ${leaf(null,-80,500,340,297)}${leaf(null,940,500,340,297,true)}
     </div>
     `

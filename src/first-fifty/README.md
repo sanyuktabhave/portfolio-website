@@ -9,3 +9,9 @@ The approved Figma case study is rendered as React components with local illustr
 The homepage remains unchanged. A future project CTA can link to this route.
 
 Validate with `npm run build`; preview using `npm run dev`.
+
+## Evidence and publication status
+
+The page separates an earlier offer-rule pilot from the subsequent UI proposal. Headline deltas are percentage-point changes, not relative lifts: 40.2% to 43.5% (+3.3 pp) and 25% to 27.3% (+2.3 pp). The second baseline follows the reported pilot card; do not replace it with 25.2% simply to reconcile an older relative-lift claim. Confirm original cohort data before revising either baseline.
+
+The fixed incentive budget is a design constraint, not a measured cost outcome. The case study does not include cohort sizes or measurement dates and does not attribute pilot outcomes to the proposed screens. Completion of 200 deliveries is not labelled ongoing activity or retention.

@@ -184,8 +184,8 @@ export function setupHomeInteractions() {
     portrait.append(lego, control)
   })
   const experienceEntries = [
-    ['April 2026 – Present', 'Product Designer 1 · Blinkit', 'I design the delivery partner app, including onboarding, the new rider experience, and the referral program.'],
-    ['2025 – 2027', 'Master’s in XR design · IIT Jodhpur', 'I’m studying interaction design for extended reality.'],
+    ['April 2026 – Present', 'Product Designer 1 · Blinkit', 'I work full-time on the delivery partner app, including onboarding, the new rider experience, and the referral program.'],
+    ['2025 – May 2027 (expected)', 'Master’s in XR design · IIT Jodhpur', 'I’m studying interaction design for extended reality alongside my full-time role at Blinkit.'],
     ['April 2024 – June 2025', 'Product Design Contractor · Uber', 'I worked on trip management for fleet suppliers and on navigation workflows for drivers of high capacity vehicles.'],
     ['December 2023 – April 2024', 'Product Design Intern · Hyperbots Inc', 'I designed conversational flows for an AI chatbot and contributed to the brand and website.'],
     ['May 2023 – August 2023', 'Product Design Intern · HDFC Bank', 'I worked on PayZapp and researched the needs of merchants using the HDFC merchant app.'],
@@ -223,7 +223,7 @@ export function setupHomeInteractions() {
     if (intro) {
       const more = [...s.querySelectorAll('p')].find(p => p.textContent.startsWith('I love collaborating with clients'))
       more?.remove()
-      intro.textContent = 'I’m Sanyukta, a product designer at Blinkit. I work on the delivery partner app, and previously designed fleet and driver workflows at Uber. I’m pursuing a master’s in XR design at IIT Jodhpur (2025–2027). ' + availability
+      intro.textContent = 'I’m Sanyukta, a full-time product designer at Blinkit, working on the delivery partner app. Previously, I designed fleet and driver workflows at Uber. Alongside work, I’m pursuing a master’s in XR design at IIT Jodhpur. ' + availability
     }
     const imgs=[...s.querySelectorAll('img')];if(!imgs.length)return
     let common=imgs[0].parentElement;while(common && !imgs.every(i=>common.contains(i)))common=common.parentElement
